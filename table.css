@@ -1,0 +1,16 @@
+table,th,td{
+    text-align:center;
+border:3px dotted;
+
+   margin-bottom:200px;
+  background-color:pink;
+}
+td{
+    padding-left:100px;
+}
+
+
+
+
+
+

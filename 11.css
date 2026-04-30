@@ -1,0 +1,33 @@
+h1{
+ text-align:center;
+ color: brown;   
+}
+.image{
+
+    background-image:url("pic.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    height:600px;
+    width:900px;
+    font-size:30px;
+}
+    
+.mm{
+    text-align:center;
+
+}
+.hh{
+    text-align:center;
+}
+button{
+    font-size:30px;
+    background-color:aqua;
+    height:100px;
+    width:100px;
+}
+a{
+color:black;
+}
+h2{
+    color:brown;
+}

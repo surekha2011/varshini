@@ -1,0 +1,35 @@
+.development{
+display:flex;
+flex-direction:row; 
+align-content:center;
+height:400px;
+width:400px;
+border:3px solid blue;
+align-items:center;
+justify-content: center;
+gap:25px;
+
+}  
+.box{
+ width:200px;
+ height:200px;
+ background-color: burlywood; 
+}
+.grow{
+ background-color:green;
+ order:20; 
+}
+
+.shrink{
+ order:6px;
+background-color:yellow;
+}
+.font-fam{
+ font-family: arial;
+ font-style: italic;
+/*sans-serif,arial,raboto*/
+}
+.pre{
+background-color: skyblue;
+}
+

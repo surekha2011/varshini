@@ -1,0 +1,78 @@
+.tag{
+   height:300px;
+   width:150px;
+   background-color: green;
+}
+.webdevelopment{
+ display:flex;
+ gap:5px;
+ width: 250px;
+ height: 200px;
+}
+.tag5{
+ color:blue;
+ height: 200px ;
+}
+.webdevelopment{
+ display:flex;
+ gap:3px;
+ width:500px;
+}
+.maha{
+background-color:blue;
+}
+.hh{
+   background-color: yellow;
+}
+.familymembers{
+   flex-direction:row-reverse;
+   display:flex;
+   gap:4px;
+}
+.kids{
+   flex-direction:column-reverse;
+   display:flex;
+   height:200px;
+   width:200px;
+   gap:5px;
+}
+.webdevelopment{
+display:flex;
+height: 200px;
+gap: 3px;
+flex-direction:column;
+ }
+ .maha{
+   background-color: pink;
+ }
+.webdevelopment{
+   display: flex;
+   height: 100px;
+   width: 200px;
+   flex-direction:column;
+   background-color: blue;
+   justify-content: flex-end;
+}
+.webdevelopment{
+   display: flex;
+   height: 100px;
+   width: 200px;
+   flex-direction:column;
+   background-color: blue;
+   align-items:center;
+}
+.webdevelopment{
+   display: flex;
+   height: 100px;
+   width: 200px;
+   flex-direction:column;
+   background-color: blue;
+   align-items:center;
+}
+.maha{
+   background-color: red;
+order:-1;
+ }
+ .tag{
+   order:-2;
+ }

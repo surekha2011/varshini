@@ -1,0 +1,10 @@
+div{
+    background-color: blueviolet;
+}
+.container{
+    display:grid;
+    grid-template-rows:1fr 4fr 1fr;
+    background-color: palegreen;
+    gap:20px;
+}
+

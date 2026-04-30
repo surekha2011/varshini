@@ -1,0 +1,21 @@
+
+
+.image{
+    background-image:url("pic.png");
+    background-size:cover;
+    height:700px;
+    width:400px;
+    font-size:20px;
+}
+.one{
+    border:solid;
+    border-color: brown;
+    color:blue;
+    padding:50px;
+    position:relative;
+    top:200px;
+    buttom:180px;
+    width:60px;
+    left:100px;
+    right: 100px;
+}

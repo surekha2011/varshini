@@ -1,0 +1,14 @@
+.maha{
+    width:100px;
+    height:80px;
+    overflow:scroll;
+    display: inline-block;
+    color:aquamarine;
+    background-color:mediumturquoise;
+}
+button{
+    font-size:25px;
+    background-color: greenyellow;
+    height:60px;
+    width: 60px;
+}

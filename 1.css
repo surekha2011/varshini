@@ -1,0 +1,19 @@
+.display h1,p{
+    display:block;
+    background-color:aqua;
+    height:200px;
+    width:200px;
+}
+.block h2,span{
+    display:inline-block;
+    background-color:blue;
+    height:200px;
+    width:100px;
+
+}
+.inline-block h3,a{
+    display:inline-block;
+    height:200px;
+    width:200px;
+    background-color: blueviolet;
+}

@@ -1,0 +1,28 @@
+.box{
+    background-color: cornflowerblue;
+    height:70px;
+    width:1000px;
+}
+.b1{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:"header header header"
+    "footer footer footer"
+    "mani-sec main-sec main-sec";
+    background-color:blue;
+}
+.box1{
+    grid-area:footer;
+}
+.box2{
+    grid-area:main-sec;
+    background-color: aqua;
+}
+.box3{
+    grid-area:main-sec;
+    background-color: purple; 
+}
+div:nth-child(3)
+{
+    color: darkorange;
+}

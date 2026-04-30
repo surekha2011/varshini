@@ -1,0 +1,40 @@
+a.link{
+    color: green;
+}
+a.visited{
+    color: red;
+}
+.varshini:first-child{
+    color: palevioletred;
+}
+a.hover{
+    color: blueviolet;
+}
+a.active{
+    color:cadetblue;
+}
+.box:hover{
+  background-color: burlywood; 
+  height:100px; 
+  width:100px;
+  box-shadow:-10px-10px 2px;
+}
+.paral{
+    text-shadow: 2px 2px 2px;
+    color: plum;
+    border-style:solid;
+    border-top-left-radius:15px;
+    background-color: greenyellow;
+    border-bottom-right-radius:10px;
+    border-top-right-radius:10px;
+    height:60px;
+}
+.maha:hover{
+    background-color:aqua;
+}
+p:nth-child(4){
+    color: green;
+}
+.maha:last-child{
+    color: purple;
+}

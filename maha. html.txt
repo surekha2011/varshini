@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<body>
+<h1>unorder list</h1>
+</head>
+<body>
+<ul><ul style="list-style-type:squre">
+<ul><ul style="list-style-type:disc">
+<ul><ul style="list-style-type:circle">
+<ul><ul style="list-style-type:none">
+
+<li>bhanu</li>
+<li>maha</li>
+<li>nagu</li>
+<li>raju</li>
+</ul>
+
+<h2>order list</h2>
+<ol sytel="list-style-type:lower alpha">
+<ol sytel="list-sytel-type:lower alpha">
+<ol sytel="list-sytel-type:upper roman">
+<ol sytel="list-sytel-type:upper roman">
+<li>raju</li>
+<li>surekha</li>
+<li>mouni</li>
+<li>nagu</li>
+</body>
+</html>
