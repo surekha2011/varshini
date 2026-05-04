@@ -1,0 +1,23 @@
+h1{
+color: purple;
+  margin-left: 50px;
+}
+b{
+    color: red;
+      margin-left: 50px;
+}
+button{
+    background-color: yellow;
+    height:55px;
+    width: 55px;
+    margin-left: 50px;
+}
+img{
+    margin-left: 50px;
+    height: 300px;
+    width: 1200px;
+}
+p{
+    margin-left: 50px;
+}
+

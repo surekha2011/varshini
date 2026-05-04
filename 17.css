@@ -1,0 +1,21 @@
+.image{
+ background-image:url(mm.jpg);
+ height:900px;
+ width:1300px;
+
+}
+h1{
+    color:aqua;
+    text-align: center;
+}
+p{
+    color:blue;
+    text-align:center;
+}
+button{
+    background-color: yellow;
+    border-radius: 50px;
+    margin-left: 600px;
+}
+    
+
